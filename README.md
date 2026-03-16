@@ -75,45 +75,6 @@ It demonstrates a complete **API automation flow** including authentication, dat
 
 ---
 
-# 🚀 Project Goals
-
-This project was created to:
-
-- Practice **API automation with Playwright**
-- Understand **authentication workflows**
-- Validate **CRUD operations**
-- Implement **CI automation with GitHub Actions**
-- Structure a **maintainable test architecture**
-
----
-
-# 🧪 Tested API Flow
-
-The automated tests cover the following scenario:
-
-1️⃣ Create user  
-2️⃣ Generate authentication token  
-3️⃣ List available books  
-4️⃣ Reserve a book  
-5️⃣ Update the reserved book  
-6️⃣ Delete the book from the user collection  
-
-This validates the complete lifecycle of the API interaction.
-
----
-
-# 🛠️ Tech Stack
-
-| Tool | Purpose |
-|-----|-----|
-Playwright | API automation |
-JavaScript | Test implementation |
-Node.js | Runtime environment |
-GitHub Actions | Continuous Integration |
-Swagger | API documentation |
-
----
-
 # 📂 Project Structure
 
 book-store-api-tests
@@ -187,27 +148,6 @@ Example:
 
 ---
 
-**tests**
-
-Contains the automated test scenarios.
-
-Example:
-
-- authentication tests
-- book reservation workflow
-
----
-
-**fixtures**
-
-Static test data used in the tests.
-
-Example:
-
-user.json
-
-
----
 
 **utils**
 
